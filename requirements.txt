@@ -1,12 +1,12 @@
 beautifulsoup4~=4.15
 pygithub~=2.10
-google-api-python-client~=2.201
-google-auth~=2.62
+google-api-python-client~=2.202
+google-auth~=2.63
 google-auth-oauthlib~=1.5
 isodate~=0.7
 jupyter~=1.1
 pandas~=3.1
-plotly~=7.1
+plotly~=7.2
 requests~=2.34
 tqdm~=4.70
 tzlocal~=5.4
