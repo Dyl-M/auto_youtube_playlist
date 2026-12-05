@@ -29991,3 +29991,12 @@
 2026-12-04 21:50:31+0000 [INFO] - 10 video(s) removed.
 2026-12-04 21:50:32+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
 2026-12-04 21:50:32+0000 [INFO] - Process ended.
+2026-12-05 03:18:29+0000 [INFO] - Process started.
+2026-12-05 03:18:30+0000 [INFO] - API credentials refreshed.
+2026-12-05 03:18:30+0000 [INFO] - YouTube service created successfully.
+2026-12-05 03:19:05+0000 [WARNING] - Unparseable page data for channel UCbr_gpafjcwT_MjV6K3Nh5g: Expecting ',' delimiter: line 1 column 779853 (char 779852)
+2026-12-05 03:20:06+0000 [INFO] - No livestream added or removed.
+2026-12-05 03:20:18+0000 [INFO] - Livestreams playlist sorted.
+2026-12-05 03:21:19+0000 [INFO] - 2 new video(s) added.
+2026-12-05 03:21:21+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
+2026-12-05 03:21:21+0000 [INFO] - Process ended.

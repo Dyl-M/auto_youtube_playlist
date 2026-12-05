@@ -1,15 +1,9 @@
-2026-12-04 21:47:29+0000 [INFO] - Process started.
-2026-12-04 21:47:29+0000 [INFO] - API credentials refreshed.
-2026-12-04 21:47:29+0000 [INFO] - YouTube service created successfully.
-2026-12-04 21:47:46+0000 [WARNING] - Unparseable page data for channel UCMaoxh46hAsqlaVk2HcZkcg: Expecting ',' delimiter: line 1 column 1585773 (char 1585772)
-2026-12-04 21:48:10+0000 [WARNING] - Unparseable page data for channel UCX4sShAQf01LYjYQhG2ZgKg: Expecting ',' delimiter: line 1 column 1292610 (char 1292609)
-2026-12-04 21:48:20+0000 [WARNING] - Unparseable page data for channel UCjvIVmYKXtpGZDKVS5GlhMQ: Expecting ',' delimiter: line 1 column 470326 (char 470325)
-2026-12-04 21:48:34+0000 [WARNING] - Unparseable page data for channel UC2ZsqkwvxEpw-aYAIJHTRDg: Expecting ',' delimiter: line 1 column 1573407 (char 1573406)
-2026-12-04 21:49:08+0000 [INFO] - 2 livestream(s) removed.
-2026-12-04 21:49:20+0000 [WARNING] - (YIiDhX4cLOU) - [{'message': 'Invalid specified snippet.', 'domain': 'youtube.playlistItem', 'reason': 'invalidSnippet'}]
-2026-12-04 21:49:20+0000 [WARNING] - (IvuwTft-0cM) - [{'message': 'Invalid playlist item position.', 'domain': 'youtube.playlistItem', 'reason': 'invalidPlaylistItemPosition'}]
-2026-12-04 21:49:20+0000 [INFO] - Livestreams playlist sorted.
-2026-12-04 21:50:28+0000 [INFO] - 9 new video(s) added.
-2026-12-04 21:50:31+0000 [INFO] - 10 video(s) removed.
-2026-12-04 21:50:32+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
-2026-12-04 21:50:32+0000 [INFO] - Process ended.
+2026-12-05 03:18:29+0000 [INFO] - Process started.
+2026-12-05 03:18:30+0000 [INFO] - API credentials refreshed.
+2026-12-05 03:18:30+0000 [INFO] - YouTube service created successfully.
+2026-12-05 03:19:05+0000 [WARNING] - Unparseable page data for channel UCbr_gpafjcwT_MjV6K3Nh5g: Expecting ',' delimiter: line 1 column 779853 (char 779852)
+2026-12-05 03:20:06+0000 [INFO] - No livestream added or removed.
+2026-12-05 03:20:18+0000 [INFO] - Livestreams playlist sorted.
+2026-12-05 03:21:19+0000 [INFO] - 2 new video(s) added.
+2026-12-05 03:21:21+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
+2026-12-05 03:21:21+0000 [INFO] - Process ended.
