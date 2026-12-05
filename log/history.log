@@ -30000,3 +30000,11 @@
 2026-12-05 03:21:19+0000 [INFO] - 2 new video(s) added.
 2026-12-05 03:21:21+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
 2026-12-05 03:21:21+0000 [INFO] - Process ended.
+2026-12-05 05:57:45+0000 [INFO] - Process started.
+2026-12-05 05:57:45+0000 [INFO] - API credentials refreshed.
+2026-12-05 05:57:45+0000 [INFO] - YouTube service created successfully.
+2026-12-05 05:57:57+0000 [WARNING] - Unparseable page data for channel UCbAEthmNnJk8JVZP8FWXqZg: Expecting ',' delimiter: line 1 column 306853 (char 306852)
+2026-12-05 05:58:11+0000 [WARNING] - Unparseable page data for channel UC6CRaOH3VjJRDT2xqCRmOvA: Expecting ',' delimiter: line 1 column 167248 (char 167247)
+2026-12-05 05:59:12+0000 [WARNING] - Unparseable page data for channel UCO6Rq8SSY5ui4ptyMkLirIQ: Expecting ',' delimiter: line 1 column 1100013 (char 1100012)
+2026-12-05 05:59:27+0000 [INFO] - No livestream added or removed.
+2026-12-05 05:59:33+0000 [WARNING] - Quota exceeded for YouTube projects.
