@@ -1,13 +1,10 @@
-2026-12-10 01:59:51+0000 [INFO] - Process started.
-2026-12-10 01:59:51+0000 [INFO] - API credentials refreshed.
-2026-12-10 01:59:51+0000 [INFO] - YouTube service created successfully.
-2026-12-10 01:59:59+0000 [WARNING] - Unparseable page data for channel UCDAaatJidv4z_5aE71bV6yg: Expecting ',' delimiter: line 1 column 1029773 (char 1029772)
-2026-12-10 02:00:04+0000 [WARNING] - Unparseable page data for channel UC32W3Kpoh6T6pG5PrWm0LTQ: Expecting ',' delimiter: line 1 column 2422183 (char 2422182)
-2026-12-10 02:00:23+0000 [WARNING] - Unparseable page data for channel UCwZfDJtxmSWP50o9QHmf-hw: Expecting ',' delimiter: line 1 column 1114949 (char 1114948)
-2026-12-10 02:00:30+0000 [WARNING] - Unparseable page data for channel UC029oCuh2jKkEEZcWdGG5xA: Expecting ',' delimiter: line 1 column 251428 (char 251427)
-2026-12-10 02:01:41+0000 [INFO] - No livestream added or removed.
-2026-12-10 02:01:51+0000 [INFO] - Livestreams playlist sorted.
-2026-12-10 02:02:54+0000 [INFO] - 7 new video(s) added.
-2026-12-10 02:02:55+0000 [INFO] - 5 video(s) removed.
-2026-12-10 02:02:57+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
-2026-12-10 02:02:57+0000 [INFO] - Process ended.
+2026-12-10 13:18:26+0000 [INFO] - Process started.
+2026-12-10 13:18:26+0000 [INFO] - API credentials refreshed.
+2026-12-10 13:18:26+0000 [INFO] - YouTube service created successfully.
+2026-12-10 13:19:29+0000 [WARNING] - Unparseable page data for channel UCLTZddgA_La9H4Ngg99t_QQ: Expecting ',' delimiter: line 1 column 277974 (char 277973)
+2026-12-10 13:19:42+0000 [WARNING] - Unparseable page data for channel UCLFiirHOF-wa3QRExEa4m8A: Expecting ',' delimiter: line 1 column 1834752 (char 1834751)
+2026-12-10 13:20:09+0000 [INFO] - No livestream added or removed.
+2026-12-10 13:20:24+0000 [INFO] - Livestreams playlist sorted.
+2026-12-10 13:21:49+0000 [INFO] - 2 video(s) removed.
+2026-12-10 13:21:50+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
+2026-12-10 13:21:50+0000 [INFO] - Process ended.
