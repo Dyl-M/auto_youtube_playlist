@@ -1,11 +1,13 @@
-2026-12-17 17:42:40+0000 [INFO] - Process started.
-2026-12-17 17:42:40+0000 [INFO] - API credentials refreshed.
-2026-12-17 17:42:40+0000 [INFO] - YouTube service created successfully.
-2026-12-17 17:42:52+0000 [WARNING] - Unparseable page data for channel UCouEBciGjQjW_6zVkmhWNRQ: Expecting ',' delimiter: line 1 column 1034701 (char 1034700)
-2026-12-17 17:43:05+0000 [WARNING] - Unparseable page data for channel UC-SygDfqa_ALKX3M3HE16vw: Expecting ',' delimiter: line 1 column 1040483 (char 1040482)
-2026-12-17 17:44:23+0000 [INFO] - 3 livestream(s) removed.
-2026-12-17 17:44:42+0000 [INFO] - Livestreams playlist sorted.
-2026-12-17 17:45:53+0000 [INFO] - 3 new video(s) added.
-2026-12-17 17:45:56+0000 [INFO] - 5 video(s) removed.
-2026-12-17 17:45:58+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
-2026-12-17 17:45:58+0000 [INFO] - Process ended.
+2026-12-17 21:50:36+0000 [INFO] - Process started.
+2026-12-17 21:50:36+0000 [INFO] - API credentials refreshed.
+2026-12-17 21:50:36+0000 [INFO] - YouTube service created successfully.
+2026-12-17 21:51:07+0000 [WARNING] - Unparseable page data for channel UCSXm6c-n6lsjtyjvdD0bFVw: Expecting ',' delimiter: line 1 column 859460 (char 859459)
+2026-12-17 21:51:17+0000 [WARNING] - Unparseable page data for channel UCe55Gy-hFDvLZp8C8BZhBnw: Expecting ',' delimiter: line 1 column 1101887 (char 1101886)
+2026-12-17 21:51:26+0000 [WARNING] - Unparseable page data for channel UCNwFuUbJXKQpP1ot1ZEE6Yg: Expecting ',' delimiter: line 1 column 458459 (char 458458)
+2026-12-17 21:51:59+0000 [WARNING] - Unparseable page data for channel UCalCDSmZAYD73tqVZ4l8yJg: Expecting ',' delimiter: line 1 column 1833833 (char 1833832)
+2026-12-17 21:52:07+0000 [INFO] - No livestream added or removed.
+2026-12-17 21:52:14+0000 [INFO] - Livestreams playlist sorted.
+2026-12-17 21:53:14+0000 [INFO] - 2 new video(s) added.
+2026-12-17 21:53:15+0000 [INFO] - 2 video(s) removed.
+2026-12-17 21:53:16+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
+2026-12-17 21:53:16+0000 [INFO] - Process ended.
