@@ -1,11 +1,10 @@
-2026-12-18 21:32:49+0000 [INFO] - Process started.
-2026-12-18 21:32:49+0000 [INFO] - API credentials refreshed.
-2026-12-18 21:32:49+0000 [INFO] - YouTube service created successfully.
-2026-12-18 21:33:05+0000 [WARNING] - Unparseable page data for channel UCdbFjONDWTsdy8pgCsgvlxg: Expecting ',' delimiter: line 1 column 768459 (char 768458)
-2026-12-18 21:33:24+0000 [WARNING] - Unparseable page data for channel UCMRrge2ToIanH-mU-2sYWFw: Expecting ',' delimiter: line 1 column 708945 (char 708944)
-2026-12-18 21:34:16+0000 [INFO] - No livestream added or removed.
-2026-12-18 21:34:23+0000 [INFO] - Livestreams playlist sorted.
-2026-12-18 21:35:24+0000 [INFO] - 4 new video(s) added.
-2026-12-18 21:35:25+0000 [INFO] - 3 video(s) removed.
-2026-12-18 21:35:26+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
-2026-12-18 21:35:26+0000 [INFO] - Process ended.
+2026-12-19 00:59:47+0000 [INFO] - Process started.
+2026-12-19 00:59:47+0000 [INFO] - API credentials refreshed.
+2026-12-19 00:59:47+0000 [INFO] - YouTube service created successfully.
+2026-12-19 01:00:17+0000 [WARNING] - Unparseable page data for channel UCBYg9_11ErMsFFNR66TRuLA: Expecting ',' delimiter: line 1 column 397925 (char 397924)
+2026-12-19 01:00:49+0000 [WARNING] - Unparseable page data for channel UCVtJOq_ziepf5MpjsTWxJeg: Expecting ',' delimiter: line 1 column 935014 (char 935013)
+2026-12-19 01:01:20+0000 [INFO] - No livestream added or removed.
+2026-12-19 01:01:26+0000 [INFO] - Livestreams playlist sorted.
+2026-12-19 01:02:16+0000 [INFO] - 2 new video(s) added.
+2026-12-19 01:02:18+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
+2026-12-19 01:02:18+0000 [INFO] - Process ended.
