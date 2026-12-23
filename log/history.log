@@ -30454,3 +30454,15 @@
 2026-12-23 00:10:17+0000 [INFO] - 1 video(s) removed.
 2026-12-23 00:10:18+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
 2026-12-23 00:10:18+0000 [INFO] - Process ended.
+2026-12-23 04:06:51+0000 [INFO] - Process started.
+2026-12-23 04:06:51+0000 [INFO] - API credentials refreshed.
+2026-12-23 04:06:51+0000 [INFO] - YouTube service created successfully.
+2026-12-23 04:07:01+0000 [WARNING] - Unparseable page data for channel UCrUT57KGEzrCrmLb4PRgluw: Expecting ',' delimiter: line 1 column 904287 (char 904286)
+2026-12-23 04:07:23+0000 [WARNING] - Unparseable page data for channel UCo3k9omEUs5QuZn63ajcyPg: Expecting ',' delimiter: line 1 column 1745982 (char 1745981)
+2026-12-23 04:07:36+0000 [WARNING] - Unparseable page data for channel UCXLrdG_ZVt4US1iV40ytiQQ: Expecting ',' delimiter: line 1 column 853107 (char 853106)
+2026-12-23 04:07:46+0000 [WARNING] - Unparseable page data for channel UC_GPMS6hGLIKyafmNUsjY7g: Expecting ',' delimiter: line 1 column 285954 (char 285953)
+2026-12-23 04:08:15+0000 [INFO] - No livestream added or removed.
+2026-12-23 04:08:26+0000 [INFO] - Livestreams playlist sorted.
+2026-12-23 04:09:16+0000 [INFO] - 1 new video(s) added.
+2026-12-23 04:09:17+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
+2026-12-23 04:09:17+0000 [INFO] - Process ended.
