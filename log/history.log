@@ -30494,3 +30494,12 @@
 2026-12-24 05:08:50+0000 [INFO] - No video added or removed.
 2026-12-24 05:08:51+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
 2026-12-24 05:08:51+0000 [INFO] - Process ended.
+2026-12-24 18:22:32+0000 [INFO] - Process started.
+2026-12-24 18:22:32+0000 [INFO] - API credentials refreshed.
+2026-12-24 18:22:32+0000 [INFO] - YouTube service created successfully.
+2026-12-24 18:22:53+0000 [WARNING] - Unparseable page data for channel UCPfyre-gaEZkTl5oCoxtkSQ: Expecting ',' delimiter: line 1 column 1785375 (char 1785374)
+2026-12-24 18:23:34+0000 [WARNING] - Unparseable page data for channel UCNVeD_tHABqF-fvbe20ZsPA: Expecting ',' delimiter: line 1 column 1151152 (char 1151151)
+2026-12-24 18:23:54+0000 [WARNING] - Unparseable page data for channel UCbcqnfcUqICWo2dnkqGu_Vg: Expecting ',' delimiter: line 1 column 571585 (char 571584)
+2026-12-24 18:23:57+0000 [INFO] - 1 livestream(s) removed.
+2026-12-24 18:24:08+0000 [INFO] - Livestreams playlist sorted.
+2026-12-24 18:24:55+0000 [ERROR] - [UUjPLSfHW5YMkvwSCeP8NCTQ] Unknown error: backendError
