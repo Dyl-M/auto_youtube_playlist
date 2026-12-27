@@ -1,9 +1,9 @@
-2026-12-27 17:56:14+0000 [INFO] - Process started.
-2026-12-27 17:56:14+0000 [INFO] - API credentials refreshed.
-2026-12-27 17:56:14+0000 [INFO] - YouTube service created successfully.
-2026-12-27 17:56:34+0000 [WARNING] - Request error with this channel UC7tD6Ifrwbiy-BoaAHEinmQ: HTTPSConnectionPool(host='www.youtube.com', port=443): Read timed out.
-2026-12-27 17:57:57+0000 [INFO] - No livestream added or removed.
-2026-12-27 17:58:15+0000 [INFO] - Livestreams playlist sorted.
-2026-12-27 17:59:18+0000 [INFO] - No video added or removed.
-2026-12-27 17:59:20+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
-2026-12-27 17:59:20+0000 [INFO] - Process ended.
+2026-12-27 22:02:30+0000 [INFO] - Process started.
+2026-12-27 22:02:30+0000 [INFO] - API credentials refreshed.
+2026-12-27 22:02:30+0000 [INFO] - YouTube service created successfully.
+2026-12-27 22:03:35+0000 [WARNING] - Unparseable page data for channel UC9UTBXS_XpBCUIcOG7fwM8A: Expecting ',' delimiter: line 1 column 1597381 (char 1597380)
+2026-12-27 22:04:14+0000 [INFO] - No livestream added or removed.
+2026-12-27 22:04:24+0000 [INFO] - Livestreams playlist sorted.
+2026-12-27 22:05:23+0000 [INFO] - 1 new video(s) added.
+2026-12-27 22:05:25+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
+2026-12-27 22:05:25+0000 [INFO] - Process ended.
