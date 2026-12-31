@@ -1,10 +1,13 @@
-2026-12-31 05:16:21+0000 [INFO] - Process started.
-2026-12-31 05:16:21+0000 [INFO] - API credentials refreshed.
-2026-12-31 05:16:21+0000 [INFO] - YouTube service created successfully.
-2026-12-31 05:17:19+0000 [WARNING] - Unparseable page data for channel UCMOgdURr7d8pOVlc-alkfRg: Expecting ',' delimiter: line 1 column 1908249 (char 1908248)
-2026-12-31 05:17:43+0000 [WARNING] - Unparseable page data for channel UC1vdi4J54ucetZoFAfQenMg: Expecting ',' delimiter: line 1 column 1331007 (char 1331006)
-2026-12-31 05:17:47+0000 [INFO] - No livestream added or removed.
-2026-12-31 05:17:55+0000 [INFO] - Livestreams playlist sorted.
-2026-12-31 05:18:43+0000 [INFO] - 1 new video(s) added.
-2026-12-31 05:18:44+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
-2026-12-31 05:18:44+0000 [INFO] - Process ended.
+2026-12-31 19:34:41+0000 [INFO] - Process started.
+2026-12-31 19:34:41+0000 [INFO] - API credentials refreshed.
+2026-12-31 19:34:41+0000 [INFO] - YouTube service created successfully.
+2026-12-31 19:34:50+0000 [WARNING] - Unparseable page data for channel UCuQvsnvJcFQEtX_C_X7AtOw: Expecting ',' delimiter: line 1 column 415364 (char 415363)
+2026-12-31 19:34:57+0000 [WARNING] - Unparseable page data for channel UC8y7Xa0E1Lo6PnVsu2KJbOA: Expecting ',' delimiter: line 1 column 1755751 (char 1755750)
+2026-12-31 19:36:22+0000 [INFO] - 2 livestream(s) removed.
+2026-12-31 19:36:35+0000 [WARNING] - (YUhIbq6pAvk) - [{'message': 'Invalid specified snippet.', 'domain': 'youtube.playlistItem', 'reason': 'invalidSnippet'}]
+2026-12-31 19:36:36+0000 [WARNING] - (IvuwTft-0cM) - [{'message': 'Invalid playlist item position.', 'domain': 'youtube.playlistItem', 'reason': 'invalidPlaylistItemPosition'}]
+2026-12-31 19:36:36+0000 [INFO] - Livestreams playlist sorted.
+2026-12-31 19:37:43+0000 [INFO] - 3 new video(s) added.
+2026-12-31 19:37:44+0000 [INFO] - 2 video(s) removed.
+2026-12-31 19:37:45+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
+2026-12-31 19:37:45+0000 [INFO] - Process ended.
