@@ -30710,3 +30710,19 @@
 2026-12-31 19:37:44+0000 [INFO] - 2 video(s) removed.
 2026-12-31 19:37:45+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
 2026-12-31 19:37:45+0000 [INFO] - Process ended.
+2027-01-01 01:13:17+0000 [INFO] - Process started.
+2027-01-01 01:13:17+0000 [INFO] - API credentials refreshed.
+2027-01-01 01:13:17+0000 [INFO] - YouTube service created successfully.
+2027-01-01 01:13:24+0000 [WARNING] - Unparseable page data for channel UCp6bpinXPzdx7d7-gekWzZQ: Expecting ',' delimiter: line 1 column 974560 (char 974559)
+2027-01-01 01:14:03+0000 [WARNING] - Unparseable page data for channel UCCYyPjBATsUOdwpqrvr8z-Q: Expecting ',' delimiter: line 1 column 1897206 (char 1897205)
+2027-01-01 01:14:20+0000 [WARNING] - Unparseable page data for channel UCZyL_PmshsD4VQtFvhtUSXA: Expecting ',' delimiter: line 1 column 385556 (char 385555)
+2027-01-01 01:14:28+0000 [WARNING] - Unparseable page data for channel UCr45VhwCBYwMfdN-gz7W_OA: Expecting ',' delimiter: line 1 column 802288 (char 802287)
+2027-01-01 01:14:33+0000 [WARNING] - Unparseable page data for channel UC3hV4vnwzTUPSb7CAx4mXvg: Expecting ',' delimiter: line 1 column 1153326 (char 1153325)
+2027-01-01 01:14:51+0000 [INFO] - 1 livestream(s) removed.
+2027-01-01 01:14:59+0000 [WARNING] - (iroaDQXjYEo) - [{'message': 'Invalid specified snippet.', 'domain': 'youtube.playlistItem', 'reason': 'invalidSnippet'}]
+2027-01-01 01:15:00+0000 [WARNING] - (IvuwTft-0cM) - [{'message': 'Invalid playlist item position.', 'domain': 'youtube.playlistItem', 'reason': 'invalidPlaylistItemPosition'}]
+2027-01-01 01:15:00+0000 [INFO] - Livestreams playlist sorted.
+2027-01-01 01:15:57+0000 [INFO] - 5 new video(s) added.
+2027-01-01 01:15:57+0000 [INFO] - 2 video(s) removed.
+2027-01-01 01:15:59+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
+2027-01-01 01:15:59+0000 [INFO] - Process ended.
